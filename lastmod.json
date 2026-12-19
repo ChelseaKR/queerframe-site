@@ -1,0 +1,601 @@
+{
+ "pages": {
+  "/": {
+   "changed": "2026-12-17",
+   "fingerprint": "cf2a039323baa8bc09f0e22ff318be8bec9bae273e45e61c91ef57c52ce7ea4f"
+  },
+  "/airing/": {
+   "changed": "2026-12-19",
+   "fingerprint": "8becdf5cd958e8c56888665f6d6866dce1917803a51c3203498deb106bfe702f"
+  },
+  "/findings/finales/": {
+   "changed": "2026-11-18",
+   "fingerprint": "2ff16b642a38fb5f2c32f288dba27acfeefd763d5e03abb9277666e5fd8b6f0f"
+  },
+  "/press/": {
+   "changed": "2026-12-08",
+   "fingerprint": "c09a2a28bac3010ebb56dc9285ab4313b2e4aa544cefcb288d426b58aba6cfae"
+  },
+  "/shows/": {
+   "changed": "2026-12-19",
+   "fingerprint": "f1b3b3ac7510c87d91b6cf50d001f8545aa36b10a2e87f6fd912bffc92d1f6d0"
+  },
+  "/shows/13-reasons-why/": {
+   "changed": "2026-12-17",
+   "fingerprint": "3f0303388e1e03d8176316329e58363655da706cf3aae2fe9ec38a08635b96ba"
+  },
+  "/shows/3/": {
+   "changed": "2026-12-17",
+   "fingerprint": "3fd9762700e7b3cd88b68361305bc3eb8fa371fa41a613d373460fd8af9ca9c4"
+  },
+  "/shows/9-1-1/": {
+   "changed": "2026-12-17",
+   "fingerprint": "f2f480c84860a31493fb3408c527581dba3396056d826fe9680759d4c79d6f75"
+  },
+  "/shows/ackley-bridge/": {
+   "changed": "2026-12-17",
+   "fingerprint": "e145b65f173b36def4186eab1875cc6204043adf2d111368c1ed98a644709d1f"
+  },
+  "/shows/adventure-time-fionna-cake/": {
+   "changed": "2026-12-19",
+   "fingerprint": "bcb20aa9bd5ed72ccab66c284aa177736cfd3b0e8e643b6c3983bb556bb0ae3e"
+  },
+  "/shows/all-american/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b86fb718ac1ac9e80cfd7d2b5a7ed06a0ed2e6daeb0e8efec0416df1e52ffb42"
+  },
+  "/shows/american-horror-story/": {
+   "changed": "2026-12-17",
+   "fingerprint": "abe7b6774cfdf0e6802e81ffb15d03312d98ce8d6eb44cdf623e9e7086100038"
+  },
+  "/shows/amphibia/": {
+   "changed": "2026-12-17",
+   "fingerprint": "258f88df0c94518ced1fd2012d8239b84ec90ca1217fe7783b9076afe22f2674"
+  },
+  "/shows/as-five/": {
+   "changed": "2026-12-17",
+   "fingerprint": "2f2770504275cd7012a351febaf72ae0caedcfc7e02b4343c1c8ff7786033fe6"
+  },
+  "/shows/batwoman/": {
+   "changed": "2026-12-17",
+   "fingerprint": "1c1abfed622e0901562af40f38fa17b2bfbca4df28a6b674b9e331f1a15778f0"
+  },
+  "/shows/big-mouth/": {
+   "changed": "2026-12-17",
+   "fingerprint": "00df4941f3358f75b49a308587ac45ccbf05b04a2f2eaa517628176368da711c"
+  },
+  "/shows/black-mirror/": {
+   "changed": "2026-12-17",
+   "fingerprint": "e8cbfd50e0ff847a8f55593e5a795a5fe0f61c19cbbc45c6c89bf60b6aa4e7ce"
+  },
+  "/shows/bojack-horseman/": {
+   "changed": "2026-12-17",
+   "fingerprint": "4217a6c9aa3a03e265c9cc4018d9a9c38532e16968651bbfafc74e7e2c26516b"
+  },
+  "/shows/bones/": {
+   "changed": "2026-12-17",
+   "fingerprint": "6447f87e6b8cdc9667cf3e261c421a5e13c085072122b9271fc59806d0d2c118"
+  },
+  "/shows/buffy-the-vampire-slayer/": {
+   "changed": "2026-12-17",
+   "fingerprint": "4821e867b4844aa71a5090d21d9109360c64aa55a521e194e4b42b7841221e53"
+  },
+  "/shows/call-the-midwife/": {
+   "changed": "2026-12-17",
+   "fingerprint": "62b0a43c70dd2e590d83e73f4485bba1f8fdd879d8092085113240ccfaacc289"
+  },
+  "/shows/carmilla/": {
+   "changed": "2026-12-17",
+   "fingerprint": "3a1a06d1674762bbc08858d0f175c5097dab4835a8c496f0b5a4264b48e6493f"
+  },
+  "/shows/charmed-2018/": {
+   "changed": "2026-12-17",
+   "fingerprint": "2b7ca0bbe7c710e8b95f6e6d688f0309fff9c734bc31a9697c78498dfc2fea76"
+  },
+  "/shows/chasing-life/": {
+   "changed": "2026-12-17",
+   "fingerprint": "1d255d5c7eabb10bce864875e3d603833ba109ba9a1eadde2cc8bc4e8775c102"
+  },
+  "/shows/chicago-med/": {
+   "changed": "2026-12-17",
+   "fingerprint": "06317161a71c318e0927a3f5c396832ad36c91bb8101e22db1fe65a4dfe8594a"
+  },
+  "/shows/chucky/": {
+   "changed": "2026-12-17",
+   "fingerprint": "5f6fb57da54e874293722a75a434eb370e18924e5af59de4b6bb6e802ccf8271"
+  },
+  "/shows/cobra-kai/": {
+   "changed": "2026-12-17",
+   "fingerprint": "71755a5c08977144d22a14200d517ef59a4c8bd0f58b1662fef8aa48754b62c0"
+  },
+  "/shows/code-black/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b5be87bf85a56909fe4ed7ffa73d885dbfe9e25490004748097efb9c90e99711"
+  },
+  "/shows/control-z/": {
+   "changed": "2026-12-17",
+   "fingerprint": "703a6bb91a82ed0d198cab3fbf250e89221219dbfdd7dd302b02683983cf62ff"
+  },
+  "/shows/coronation-street/": {
+   "changed": "2026-12-18",
+   "fingerprint": "4522e90c160fa50079251ef5a645f6cd1277f9020416c866dbdff029181e1ebc"
+  },
+  "/shows/coroner/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b0d25e0340fc26d6a5c7ebeb0b9844a21b7d00b6ea47580a27fec81f23e27671"
+  },
+  "/shows/craig-of-the-creek/": {
+   "changed": "2026-12-17",
+   "fingerprint": "e66932d0e62cc617367c4fc994a53b49222bc497a8659250fdf728be7e170922"
+  },
+  "/shows/deadloch/": {
+   "changed": "2026-12-17",
+   "fingerprint": "26b67364269b1d25833dcddfa571715dbd25d152bd62ef9883dac19ee3d45afd"
+  },
+  "/shows/degrassi-tng/": {
+   "changed": "2026-12-17",
+   "fingerprint": "c6041125dfff56e52ebbac3395fd531790eae1a165a132191f434e25dc299a2d"
+  },
+  "/shows/doctor-who/": {
+   "changed": "2026-12-18",
+   "fingerprint": "c853ace517c9f79036e3b1429bed6ae73575bf2a1cd39680908463c592450be8"
+  },
+  "/shows/doom-patrol/": {
+   "changed": "2026-12-17",
+   "fingerprint": "5852f0e0cef3105c1236f35f4c7c876bbca12ef30334fc9cc88f2f8a4bbd245f"
+  },
+  "/shows/elite/": {
+   "changed": "2026-12-17",
+   "fingerprint": "2cff306f714e1ecb4485f1a76f94b3e8181770d3ce547391917ba0e84850e186"
+  },
+  "/shows/elsbeth/": {
+   "changed": "2026-12-17",
+   "fingerprint": "298f3a0451a334fad3c5dd066576db3f338bc9638ea8de4ad32b4dec7cc70251"
+  },
+  "/shows/emmerdale/": {
+   "changed": "2026-12-17",
+   "fingerprint": "fc814b10dc8299fbeba74e916cd81129b4f46d67b632d3a7d16eee67b6659e87"
+  },
+  "/shows/er/": {
+   "changed": "2026-12-17",
+   "fingerprint": "1edd01590aa776cddee044dff309bf52562e48ed2e1581a002bf54bca1907733"
+  },
+  "/shows/euphoria/": {
+   "changed": "2026-12-17",
+   "fingerprint": "7bfda850b3c86763d6d113b35c76e9c523ae53cc04bc1ae74122d6f9f26018e9"
+  },
+  "/shows/faking-it/": {
+   "changed": "2026-12-17",
+   "fingerprint": "72bec46a18919b20e648eb5114882499461a53250a866cb595455330436a6c07"
+  },
+  "/shows/father-brown/": {
+   "changed": "2026-12-17",
+   "fingerprint": "0d9798bd7fb1208d75ef227e9d203bcf5d41880dbad95ccd6d044a51cd70ad37"
+  },
+  "/shows/feel-good/": {
+   "changed": "2026-12-17",
+   "fingerprint": "23c8976699aab07b8db179a76394edc0e805d7a9f47ca09330c6d360ba10759b"
+  },
+  "/shows/first-kill/": {
+   "changed": "2026-12-17",
+   "fingerprint": "d26bfeb1debc1d61f2ae3bfcf9cf86415d324c7f685aa6e9b02fa64b0c808abf"
+  },
+  "/shows/flack/": {
+   "changed": "2026-12-17",
+   "fingerprint": "4c2cded940d1290951b63066f44555319635cdb1c656324b44a92a15c4e0a18f"
+  },
+  "/shows/for-all-mankind/": {
+   "changed": "2026-12-17",
+   "fingerprint": "e00bfd08d622e8efef2411ce4d92181c4e56883b39eafb50ae56bbb4d32824ea"
+  },
+  "/shows/from/": {
+   "changed": "2026-12-17",
+   "fingerprint": "005730e6025c01712bf8b53cc0aff8467f8140d1a5796d5d76d691982db2125d"
+  },
+  "/shows/gen-v/": {
+   "changed": "2026-12-17",
+   "fingerprint": "0af5f2863539db51b6e08852639c52a0cc2a33eb028a79873d0a59fc7c9011d5"
+  },
+  "/shows/gentleman-jack/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b9e8a36f0e5d661a53f47f47e678dee8c031385c68c19bb895b8222920931f25"
+  },
+  "/shows/ghosts-us/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b5bf84a89984a2f981735238974611aaa31767280a402002981623214df6dcb1"
+  },
+  "/shows/glee/": {
+   "changed": "2026-12-17",
+   "fingerprint": "d9a08b11b5b785741e5cd35d0cdb9a823118e84549826a8d97f891b0b596a41d"
+  },
+  "/shows/good-trouble/": {
+   "changed": "2026-12-17",
+   "fingerprint": "295580a2e0841a08fd79b99e349921a9e7694922c7a46e90f47f7b87cd1cc139"
+  },
+  "/shows/grace-and-frankie/": {
+   "changed": "2026-12-17",
+   "fingerprint": "79a6452adaa39b2c259ab30c20b7ff19a0b6c6fa00b800646746d3efc351a75d"
+  },
+  "/shows/greys-anatomy/": {
+   "changed": "2026-12-17",
+   "fingerprint": "650983eb32e1197f3de6df0a4c6a37a43a194eaa020ed8efac9f0d8fe682f804"
+  },
+  "/shows/grown-ish/": {
+   "changed": "2026-12-17",
+   "fingerprint": "512ef9ea8abe69292f1a0d6b5895411d0c1255e774d371cbecec7c65867086f3"
+  },
+  "/shows/hacks/": {
+   "changed": "2026-12-17",
+   "fingerprint": "ea0084d7b16f39dd9763d3b8f9c17e02f0fff41e6394455abce8cd7b1e9a9c4a"
+  },
+  "/shows/harlem/": {
+   "changed": "2026-12-17",
+   "fingerprint": "bec6469b2bdb55b6571e0c5fba5fc24b915b7319574155c4a81f0ff3007bb62f"
+  },
+  "/shows/harley-quinn/": {
+   "changed": "2026-12-17",
+   "fingerprint": "0104b075b28b5c0e86e2270c4d3192915255ad8afc669dc225b62478706bfcc2"
+  },
+  "/shows/heartstopper/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b393acfc79c0bd7bf6d045924c74c87ead3b46a073cde3af3929bd8c78d4f4ed"
+  },
+  "/shows/helluva-boss/": {
+   "changed": "2026-12-17",
+   "fingerprint": "cdb00213c0d7c042ba49fae7edfc1013599eec2e94eea11415c3a8e1c557f584"
+  },
+  "/shows/holby-city/": {
+   "changed": "2026-12-17",
+   "fingerprint": "882882e0bf7b2f44792f2c924cdad64822acd9795264a4e809020ca6516028bd"
+  },
+  "/shows/hollyoaks/": {
+   "changed": "2026-12-17",
+   "fingerprint": "a0170d13752dac0cccdd8ce9d6700d0ba28a6a5f597a77d288b1bf8b89d1b60c"
+  },
+  "/shows/icarly/": {
+   "changed": "2026-12-17",
+   "fingerprint": "cf89085546a4390031ace13a8b1d7dddc7771fcd5210b31ab6899d615cdbf4a0"
+  },
+  "/shows/jane-the-virgin/": {
+   "changed": "2026-12-17",
+   "fingerprint": "a1aeb9e48e9cbdea87f232bf8ce28a1fc8cd471e7a860801e04e90da284ed36b"
+  },
+  "/shows/killing-eve/": {
+   "changed": "2026-12-17",
+   "fingerprint": "dac785a2d7f9edaedb9c6a1b6689fd6ad68b33c93147776c1ba5cd44b792f6e2"
+  },
+  "/shows/law-order-special-victims-unit/": {
+   "changed": "2026-12-17",
+   "fingerprint": "32944377e2559d0c85a1e5b0c4d88abd98207afbe0a0d6c0c58fc341190656cd"
+  },
+  "/shows/legacies/": {
+   "changed": "2026-12-17",
+   "fingerprint": "1dc307fc52e8e991731ce8f7c22d564168f66b747293ccaf9d21cf238702f5de"
+  },
+  "/shows/legends-of-tomorrow/": {
+   "changed": "2026-12-17",
+   "fingerprint": "a7b87fb5b7b04065d068dcf33bf7fea50d43ff9369ca48b77f071c7007cabc31"
+  },
+  "/shows/lost-girl/": {
+   "changed": "2026-12-17",
+   "fingerprint": "a576bf67425baf641f44a81cf24805089e21e8d56c11cdd43bcdd43e6eacf0fe"
+  },
+  "/shows/lovecraft-country/": {
+   "changed": "2026-12-17",
+   "fingerprint": "6a9857f79b7a46ea0706dcf697762da9849b29c2d5e167be68703d68c78cb631"
+  },
+  "/shows/manifest/": {
+   "changed": "2026-12-17",
+   "fingerprint": "6e3ca7999f8199a07d5657e83da9009813e3e88d4a4329cccaa9e27a2d6ef280"
+  },
+  "/shows/midsomer-murders/": {
+   "changed": "2026-12-17",
+   "fingerprint": "f7e7f563e4dcae9970d25ae60d6951d04c7b712a379a9dee0d5549b15ef96da8"
+  },
+  "/shows/miss-fishers-murder-mysteries/": {
+   "changed": "2026-12-17",
+   "fingerprint": "41b045d5695731f1002eda57963390197a0594766cea97cd64781bc34ccc9a09"
+  },
+  "/shows/murdoch-mysteries/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b5e8f0d2350d6afe460c732cc3457dcc9dd098ddb7c42799864dd31e5c641d34"
+  },
+  "/shows/my-adventures-with-superman/": {
+   "changed": "2026-12-17",
+   "fingerprint": "9e0390fa6be5bb7c9641f38b117bbf34a7affb65db580ccfaca2a9caf014d7f4"
+  },
+  "/shows/neighbours/": {
+   "changed": "2026-12-17",
+   "fingerprint": "41728df540e26b7e194f4bd78bda915b51558bece0942c852e0d3325c86064d5"
+  },
+  "/shows/new-amsterdam/": {
+   "changed": "2026-12-17",
+   "fingerprint": "76e3a00be96160ee5b9b4dae1ac9b494161927e02d56b45aba5b9478b824b22f"
+  },
+  "/shows/new-girl/": {
+   "changed": "2026-12-17",
+   "fingerprint": "fb19d0c500874aa002d52562f753d8054ab552e11c5a23ec061bf592701808a8"
+  },
+  "/shows/nip-tuck/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b80f0fc1644b6a98e3a9373c4d67ed53c230e4b3d4e947d8fec0e63059fff55d"
+  },
+  "/shows/one-piece/": {
+   "changed": "2026-12-17",
+   "fingerprint": "c374908822f83a65ec15ae71b410d41f3712ff7d9c4080abeb2381f987c4a3e1"
+  },
+  "/shows/only-murders-in-the-building/": {
+   "changed": "2026-12-17",
+   "fingerprint": "5c383027a74596883005c37654a25b5a2fa2051e6f02f92e173244e6cf73376d"
+  },
+  "/shows/orange-is-the-new-black/": {
+   "changed": "2026-12-17",
+   "fingerprint": "21b60622f0f6036c0c5f40846f5bb2c8827324ec97eeeaa3369a70b3a9cb9cc1"
+  },
+  "/shows/orphan-black/": {
+   "changed": "2026-12-17",
+   "fingerprint": "1ef8ce36a19267745dc69a4389d9da9a18543cdec9d3d5a92511571e26c2de78"
+  },
+  "/shows/our-flag-means-death/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b726d34725a1992c6b911ba71643e6894c2c6225eac04d9f64a056a5c2955ecb"
+  },
+  "/shows/pose/": {
+   "changed": "2026-12-17",
+   "fingerprint": "4c50f1126c3dc5e4c7d02de9045c98376061c128def35477191e919dadb0b567"
+  },
+  "/shows/pretty-little-liars/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b9b2996cfa1e290b248731062db7dbf1ce2fa50b536b636b1180ef55bf24c580"
+  },
+  "/shows/q-force/": {
+   "changed": "2026-12-17",
+   "fingerprint": "20e370a05c97694558844fffdc8c6b9faaf003eda51d8f5cc755538a43b2a61d"
+  },
+  "/shows/queer-folk-us/": {
+   "changed": "2026-12-17",
+   "fingerprint": "57c42dfa7659d2ee1efdcca20f56027532ed282977b9779c760d4f67d8bc55d7"
+  },
+  "/shows/riverdale/": {
+   "changed": "2026-12-17",
+   "fingerprint": "cf7c2545221285c3b080709710754186d5961a0373f0b96f4d7ee4b9ed28be66"
+  },
+  "/shows/rookie-blue/": {
+   "changed": "2026-12-17",
+   "fingerprint": "e63b7d5beba040061e92426359310143e4283b32e164c5643489c5fae543ac97"
+  },
+  "/shows/scandal/": {
+   "changed": "2026-12-17",
+   "fingerprint": "70033201eb471d14f7871d69b94bdd8fec0a632948ddb199217f94e872dc9fa5"
+  },
+  "/shows/schitts-creek/": {
+   "changed": "2026-12-17",
+   "fingerprint": "5c281298ea0cb06bbdec4114e12dbd9256cad7efc721e95870d2ba154ce4d9f3"
+  },
+  "/shows/sense8/": {
+   "changed": "2026-12-17",
+   "fingerprint": "bbc7f927830b8bc3e67831598468914b1f0bb2fcdd4ea15e6d649eb1fd6162cf"
+  },
+  "/shows/sex-education/": {
+   "changed": "2026-12-17",
+   "fingerprint": "2f6cdbe2d4baf22925afa3c95b3e4fee637ba29a8c41f2a45eeee4e3a3eafd05"
+  },
+  "/shows/shadow-and-bone/": {
+   "changed": "2026-12-17",
+   "fingerprint": "82595fdf13f8376ea7c56d72d476d672b1cb06ba4cb9ad46d706b38881dfa9c0"
+  },
+  "/shows/shameless-us/": {
+   "changed": "2026-12-17",
+   "fingerprint": "a76ef16c4ec66f45c9d299f176e73e50d5ee2e11207423efb2928d081480b452"
+  },
+  "/shows/shortland-street/": {
+   "changed": "2026-12-17",
+   "fingerprint": "a67135002c3860348ddaf5b238f2eb4c7f2cb8d647d4808dfe6a4d31b4a27f9c"
+  },
+  "/shows/siren/": {
+   "changed": "2026-12-17",
+   "fingerprint": "0352e3fe7165912983b0020721384742ccf4f9ba71a6a44c3cadeb4b780231df"
+  },
+  "/shows/snowpiercer/": {
+   "changed": "2026-12-17",
+   "fingerprint": "7fa5088f20033431941dcc6e395b4184cc2a6e507c5156bb407490a088264180"
+  },
+  "/shows/station-19/": {
+   "changed": "2026-12-17",
+   "fingerprint": "2696efeff7e88975b7b07a4ffe073020f5cd8bdfc7216a8b2a9e674247ed9da6"
+  },
+  "/shows/supergirl/": {
+   "changed": "2026-12-17",
+   "fingerprint": "0132826bcc48e2045e343e0b7cc61ac20ca0724820dfd0257d94f0e266b0840c"
+  },
+  "/shows/supernatural/": {
+   "changed": "2026-12-17",
+   "fingerprint": "a399f110aebf693e02e2ecb1bb65ac100ab2beee139b2b62dffc893b506a93b1"
+  },
+  "/shows/survivors-remorse/": {
+   "changed": "2026-12-17",
+   "fingerprint": "ea1bb443b3621c20ed18219222c3bfc7d000d6260b72699dc93faa2d7c400e90"
+  },
+  "/shows/swat/": {
+   "changed": "2026-12-17",
+   "fingerprint": "e6c284adcc244aa38f442dc000a3ee2994fcd88211634168965fe1ace776f0e1"
+  },
+  "/shows/the-100/": {
+   "changed": "2026-12-17",
+   "fingerprint": "debfb231aaacde5840dec6923c5407ba594e9b6c7041b5b904228df7e5ad71dd"
+  },
+  "/shows/the-blacklist/": {
+   "changed": "2026-12-17",
+   "fingerprint": "865ef63f2f764911e0932c19b6c96b3eebe9384b8ad53bb3cde5e0b49bc26b11"
+  },
+  "/shows/the-bold-type/": {
+   "changed": "2026-12-17",
+   "fingerprint": "8abef4e38b423b0772b739ecf1f07df209a4f3d77b75e770ce36f79499d35d0e"
+  },
+  "/shows/the-boys/": {
+   "changed": "2026-12-17",
+   "fingerprint": "e36e6d6b3a30c94140b133fc947287b8fc1ff26d95c1f904fac0ad2865a219d0"
+  },
+  "/shows/the-brokenwood-mysteries/": {
+   "changed": "2026-12-17",
+   "fingerprint": "63215929023e58b22d386be6b1fb96366851c8b3bab738ab544900f81d3a0b9b"
+  },
+  "/shows/the-chi/": {
+   "changed": "2026-12-17",
+   "fingerprint": "6b1b50bffe19733b92477b928e9704e170f0265fbc8ae957363d6a6789d38065"
+  },
+  "/shows/the-deuce/": {
+   "changed": "2026-12-17",
+   "fingerprint": "11e282fd0ebcfb9ab1be8432345b6167cc9e100209b43b905d5c04a60fcf0cfc"
+  },
+  "/shows/the-dragon-prince/": {
+   "changed": "2026-12-17",
+   "fingerprint": "acc08b383231f74d2b09da3ec73525ab6ee61292eef71448e178192c0097463a"
+  },
+  "/shows/the-expanse/": {
+   "changed": "2026-12-17",
+   "fingerprint": "5c6e98c2099588f4e59c02b580622fa5513bf57bd9767673a8c37a8beba58d2c"
+  },
+  "/shows/the-fall-of-the-house-of-usher/": {
+   "changed": "2026-12-17",
+   "fingerprint": "bfd36070d5d3a53b290f2f078def753cd61bf11f56679a50ac68d0250bae4c4a"
+  },
+  "/shows/the-flash/": {
+   "changed": "2026-12-17",
+   "fingerprint": "96baed5bcc64ffced492688a3cbe636e5d6eaa2ead11c31cb49e567a80357526"
+  },
+  "/shows/the-fosters/": {
+   "changed": "2026-12-17",
+   "fingerprint": "c82d4ca0562ddd1bf63362c9461654d6e1da5d77ebf508f6877ada916a1e9dee"
+  },
+  "/shows/the-girlfriend-experience/": {
+   "changed": "2026-12-17",
+   "fingerprint": "707ba6e87c175d585c1fccf5397ea23b7c40f275195e53b9b68e2aad1dc88dfd"
+  },
+  "/shows/the-good-doctor/": {
+   "changed": "2026-12-17",
+   "fingerprint": "b9597186436556109bfea2d69544b904095190ead1b4ef923750f3b541465532"
+  },
+  "/shows/the-good-wife/": {
+   "changed": "2026-12-17",
+   "fingerprint": "23bc989d4b1acf80ceced39423fa327ad35e9facddb63350767094ca29798759"
+  },
+  "/shows/the-handmaids-tale/": {
+   "changed": "2026-12-17",
+   "fingerprint": "897e2129ec6759b212427e47ec4febefde06c771c15f987059794c682b956f0f"
+  },
+  "/shows/the-l-word-generation-q/": {
+   "changed": "2026-12-17",
+   "fingerprint": "69f28caeaa9026c20efa2a3b955d8f7c5f0693140a7441808fe77f531f6fd66d"
+  },
+  "/shows/the-l-word/": {
+   "changed": "2026-12-17",
+   "fingerprint": "2a8bebe05a41f9130178fedf50a593700cc35e068483c6e7255778244c569ff3"
+  },
+  "/shows/the-last-of-us/": {
+   "changed": "2026-12-17",
+   "fingerprint": "ba4cf2b67eed8e48fafbcbe85e257435e7ad3380bc97766b07fdcd3b2bbc3826"
+  },
+  "/shows/the-loud-house/": {
+   "changed": "2026-12-17",
+   "fingerprint": "3dac8fee454a9262e8ae35da27ad87bf1247c548ac2bc694f7d914c09ac99d6b"
+  },
+  "/shows/the-mentalist/": {
+   "changed": "2026-12-17",
+   "fingerprint": "9adfd1d0efb7218f709d83915fd9c5b6e5dc41d1d8d5ec4fd8c1a53cee118176"
+  },
+  "/shows/the-mighty-nein/": {
+   "changed": "2026-12-17",
+   "fingerprint": "ca2e12660939e035f9cbcedfd53a9eb745a3b9b8029bbb0c59f234c31b258718"
+  },
+  "/shows/the-mindy-project/": {
+   "changed": "2026-12-17",
+   "fingerprint": "8ba2a876b7736f55a160fc401a7c2b4b82c4d71854302c1c24c5a62b4c6aef9d"
+  },
+  "/shows/the-morning-show/": {
+   "changed": "2026-12-17",
+   "fingerprint": "bfe3016f1212236e811d58772eeb2bd44047d6ddd4a6a08775629f8b3faa1807"
+  },
+  "/shows/the-owl-house/": {
+   "changed": "2026-12-17",
+   "fingerprint": "c9ae1d54d73aad0f937168a31f7e54c5aaefeda27334779477d89a7a465e7dff"
+  },
+  "/shows/the-pitt/": {
+   "changed": "2026-12-17",
+   "fingerprint": "237fa1f9abee940bdf575c2d08c03c95d51b81b0d09d3bb503e57d11bbae43c9"
+  },
+  "/shows/the-rookie-feds/": {
+   "changed": "2026-12-17",
+   "fingerprint": "c16f3788398d0fc1f24c19a21a0622a17d0876bbeda2da887fb4a0b1949c9a81"
+  },
+  "/shows/the-simpsons/": {
+   "changed": "2026-12-17",
+   "fingerprint": "446c2cae2f865d497c63ec7fdfa1a25032dc9622893811bdb86e8bab777f8b38"
+  },
+  "/shows/the-vampire-diaries/": {
+   "changed": "2026-12-17",
+   "fingerprint": "78e27f0f0ab6dac3142f3e5ca281417f5a6c1f088a84fe16d00a1cce9241140c"
+  },
+  "/shows/the-walking-dead/": {
+   "changed": "2026-12-17",
+   "fingerprint": "1829fe32d0f6c623e1502e993d479997b3dccbb68e2fea3d3b0a0f722ea3e326"
+  },
+  "/shows/the-wire/": {
+   "changed": "2026-12-17",
+   "fingerprint": "bb5ee73893eeea04b62988f72c6e74c3f0ef7320aaa83d81b6bfc6e15b1e8235"
+  },
+  "/shows/transparent/": {
+   "changed": "2026-12-17",
+   "fingerprint": "8cd11a6e9dc5711c646bf7332aecb1d0764aefa992b9cea2b1af0711caa75401"
+  },
+  "/shows/true-blood/": {
+   "changed": "2026-12-17",
+   "fingerprint": "6e5ccca89acac25ae8e9b7e3a4a6385859507005ab8e72221a40d79cf5f715df"
+  },
+  "/shows/tuca-bertie/": {
+   "changed": "2026-12-17",
+   "fingerprint": "777ea0d72b731660902d5311a3a0fbca122d83439d5c749dcfb40a3230f178f2"
+  },
+  "/shows/two-and-a-half-men/": {
+   "changed": "2026-12-17",
+   "fingerprint": "ff967d9d2365012e23ca8c8a6aa909c0c86c235bfdb61d1972b497d9673602f8"
+  },
+  "/shows/van-helsing/": {
+   "changed": "2026-12-17",
+   "fingerprint": "3e38d51e178e460fd0c80526af6c9bac0d792fd957f62835a7d9a2e462d27fb6"
+  },
+  "/shows/vida/": {
+   "changed": "2026-12-17",
+   "fingerprint": "502455c7828e88afa2d1a20dc4ba38dc547d1f03ff8f0c7b705a3adfd07c5285"
+  },
+  "/shows/vis-a-vis/": {
+   "changed": "2026-12-17",
+   "fingerprint": "fb8b237f2076c4807f46a82d960de2f0079df9c4edf02bebdae8f6614d85ebf2"
+  },
+  "/shows/warrior-nun/": {
+   "changed": "2026-12-17",
+   "fingerprint": "51ecb4fdcd18f7d16886acaf050da81243d2a1a9fa6dbdd3d6f1fba9a0d1c603"
+  },
+  "/shows/wentworth/": {
+   "changed": "2026-12-17",
+   "fingerprint": "f6831504b7e59a650f3c30ee7133a3a838b08a6f8d3846dec9f4182d4c9aa7cc"
+  },
+  "/shows/why-women-kill/": {
+   "changed": "2026-12-17",
+   "fingerprint": "66a247f438b88330b6a24beb432d5410ef05a2c1ab3bb09b4a16a1f1eb589faf"
+  },
+  "/shows/will-trent/": {
+   "changed": "2026-12-17",
+   "fingerprint": "01f09253ab3bbacbbcb58cfb9b0b348cd82b150968efeaf76c661bde39989dfd"
+  },
+  "/shows/wynonna-earp/": {
+   "changed": "2026-12-17",
+   "fingerprint": "429979f0bebd129f3b01d93bda4858da6310ebf5a30fa384f61b000e2c11747b"
+  },
+  "/shows/yellowjackets/": {
+   "changed": "2026-12-19",
+   "fingerprint": "5255aa118724b5366e0898b8760473b4f6e4fa974a7aa835a99211447c0bafb0"
+  }
+ },
+ "schema": 1
+}
